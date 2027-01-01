@@ -10,6 +10,7 @@ export default defineConfig({
     starlight({
       title: 'DisplayCAL',
       customCss: ['./src/styles/custom.css'],
+      components: { Footer: './src/components/Footer.astro' },
       locales: { root: { label: 'Português (Brasil)', lang: 'pt-BR' } },
       social: [{ icon: 'github', label: 'GitHub', href: REPO }],
       // Mostra o link "Editar página", que abre o arquivo no GitHub
