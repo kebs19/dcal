@@ -1,0 +1,24 @@
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: guias
+    label: Guias
+    type: collection
+    path: src/content/docs/guias
+    filename: "{primary}.md"
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - name: title
+        label: Título
+        type: string
+        required: true
+      - name: description
+        label: Descrição
+        type: string
+      - name: body
+        label: Texto
+        type: rich-text
