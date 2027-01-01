@@ -17,7 +17,7 @@ tableOfContents: false
 <a href="/guias/copyright-e-marcas/">Entender os termos</a>
 </div>
 </div>
-<img class="capa-foto" src="/uploads/capa-kit.webp" alt="Cartela de cores, maleta, calibrador Spyder e cubo de cinza da Datacolor" width="1400" height="818">
+<img class="capa-foto" src="/uploads/datacolor-kit-27.png" alt="Cartela de cores, maleta, calibrador Spyder e cubo de cinza da Datacolor" width="1312" height="767">
 </div>
 <p class="capa-rodape">Conteúdo totalmente desvinculado de fabricantes de dispositivos calibradores. Este site é feito por usuários de calibradores para outros usuários falantes de português.</p>
 </div>
