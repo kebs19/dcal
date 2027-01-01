@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 // TROQUE pelo endereço do seu repositório no GitHub
-const REPO = 'https://github.com/SEU-USUARIO/minha-wiki';
+const REPO = 'https://github.com/kebs19/dcal';
 
 export default defineConfig({
   integrations: [
