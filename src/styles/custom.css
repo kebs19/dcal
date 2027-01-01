@@ -79,3 +79,14 @@ main:has(.capa-nova) > .content-panel:first-of-type { display: none; }
 @container (max-width: 52rem) {
   .capa-painel { grid-template-columns: 1fr; padding: 1.5rem; }
 }
+
+/* Tabelas com capturas de tela */
+:root:has(.sl-markdown-content table img) { --sl-content-width: 75rem; }
+.sl-markdown-content table img { width: 30rem; min-width: 16rem; padding: 0; background: none; }
+.sl-markdown-content table:has(img) td { vertical-align: top; }
+.sl-markdown-content table:has(img) td:nth-child(2) { min-width: 14rem; }
+@media (max-width: 50rem) {
+  .sl-markdown-content table:has(img) :is(tbody, tr, td) { display: block; width: 100%; }
+  .sl-markdown-content table:has(img) thead { display: none; }
+  .sl-markdown-content table img { width: 100%; min-width: 0; }
+}
