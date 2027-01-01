@@ -1,5 +1,6 @@
-/* Tema "Galeria": cinzas neutros (não interferem nas fotos) e magenta de impressão */
 @import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Manrope:wght@500;800&display=swap');
+/* Tema "Galeria": cinzas neutros (não interferem nas fotos) e magenta de impressão */
 
 :root {
   --sl-font: 'Source Sans 3', system-ui, sans-serif;
@@ -54,3 +55,27 @@ h1#_top { font-weight: 800; overflow-wrap: anywhere; }
 }
 /* Logo na altura do nome do site */
 .site-title img { height: 1.5em; width: auto; }
+
+/* ===== Capa ===== */
+
+:root:has(.capa-nova) { --sl-content-width: 100%; }
+main:has(.capa-nova) > .content-panel:first-of-type { display: none; }
+
+.capa-nova { container-type: inline-size; font-family: 'DM Sans', system-ui, sans-serif; }
+.sl-markdown-content .capa-nova * { margin: 0; }
+.capa-painel { display: grid; grid-template-columns: 1fr 1.35fr; align-items: center; gap: 2rem; padding: 3rem; background: #193d3b; color: #e8efe6; }
+.capa-texto { display: flex; flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+.capa-bandeira { width: 3rem; }
+.sl-markdown-content .capa-nova h1 { font: 800 clamp(2.75rem, 8cqi, 6rem)/1 'Manrope', system-ui, sans-serif; letter-spacing: -0.04em; color: #f8f8f2; }
+.capa-nova h1 span { color: #bce6c3; }
+.capa-lema { font: 500 clamp(1.4rem, 2.8cqi, 2.4rem)/1.4 'Manrope', system-ui, sans-serif; }
+.sl-markdown-content .capa-nova .capa-aviso { font-size: 0.8rem; }
+.capa-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
+.sl-markdown-content .capa-nova a { color: #e8efe6; text-underline-offset: 0.3em; }
+.sl-markdown-content .capa-nova a.capa-botao { padding: 0.9rem 1.5rem; border-radius: 0.6rem; background: #bce6c3; color: #193d3b; font-weight: 700; text-decoration: none; }
+.sl-markdown-content .capa-nova img.capa-foto { width: 100%; height: auto; padding: 0; border: 0; background: none; }
+.sl-markdown-content .capa-nova .capa-rodape { padding: 1.25rem 2rem; background: #eef1ea; color: #3f4a46; font: 0.85rem/1.6 ui-monospace, monospace; text-align: center; }
+
+@container (max-width: 52rem) {
+  .capa-painel { grid-template-columns: 1fr; padding: 1.5rem; }
+}
