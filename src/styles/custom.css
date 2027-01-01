@@ -1,0 +1,54 @@
+/* Tema "Galeria": cinzas neutros (não interferem nas fotos) e magenta de impressão */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+  --sl-font: 'Source Sans 3', system-ui, sans-serif;
+  --sl-content-width: 50rem;
+  --sl-color-accent-low: #3d1029;
+  --sl-color-accent: #d1127a;
+  --sl-color-accent-high: #ffb3da;
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #ececec;
+  --sl-color-gray-2: #c4c4c4;
+  --sl-color-gray-3: #8f8f8f;
+  --sl-color-gray-4: #575757;
+  --sl-color-gray-5: #383838;
+  --sl-color-gray-6: #262626;
+  --sl-color-black: #1a1a1a;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #fbd9ec;
+  --sl-color-accent: #b80d6a;
+  --sl-color-accent-high: #6d073f;
+  --sl-color-white: #161616;
+  --sl-color-gray-1: #252525;
+  --sl-color-gray-2: #383838;
+  --sl-color-gray-3: #595959;
+  --sl-color-gray-4: #8c8c8c;
+  --sl-color-gray-5: #c9c9c9;
+  --sl-color-gray-6: #ededed;
+  --sl-color-gray-7: #f6f6f6;
+  --sl-color-black: #ffffff;
+}
+
+h1, h2, h3, .site-title {
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-stretch: 125%;
+  letter-spacing: -0.01em;
+}
+
+h1#_top { font-weight: 800; overflow-wrap: anywhere; }
+
+/* Barra de cores CMYK no topo, como nas provas de impressão */
+.page > header {
+  border-top: 5px solid transparent;
+  border-image: linear-gradient(90deg, #00a0df 0 25%, #e6007e 0 50%, #ffd500 0 75%, #111 0) 5;
+}
+
+/* Fotos com moldura de passe-partout */
+.sl-markdown-content img {
+  padding: 0.75rem;
+  background: #fff;
+  border: 1px solid var(--sl-color-gray-5);
+}
