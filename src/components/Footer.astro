@@ -1,0 +1,23 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+
+const REPO_ID = 'COLE_O_data-repo-id';
+const CATEGORIA_ID = 'COLE_O_data-category-id';
+
+const { id } = Astro.locals.starlightRoute;
+const mostrar = id !== '' && id !== 'index' && id !== '404';
+---
+
+<Default><slot /></Default>
+
+{mostrar && (
+  <section>
+    <h2>Discussão</h2>
+    <script is:inline src="https://giscus.app/client.js"
+      data-repo="kebs19/dcal" data-repo-id={R_kgDOWqbCnw}
+      data-category="Announcements" data-category-id={DIC_kwDOWqbCn84DO8gW}
+      data-mapping="pathname" data-strict="1"
+      data-theme="preferred_color_scheme" data-lang="pt"
+      crossorigin="anonymous" async></script>
+  </section>
+)}
