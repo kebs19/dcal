@@ -11,8 +11,6 @@ export default defineConfig({
       title: 'DisplayCAL',
       logo: { src: './src/assets/logo.png', alt: '' },
       customCss: ['./src/styles/custom.css'],
-      /* Logo na altura do nome do site */
-.site-title img { height: 1.5em; width: auto; }
       components: { Footer: './src/components/Footer.astro' },
       locales: { root: { label: 'Português (Brasil)', lang: 'pt-BR' } },
       social: [{ icon: 'github', label: 'GitHub', href: REPO }],
