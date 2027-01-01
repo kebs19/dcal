@@ -52,3 +52,5 @@ h1#_top { font-weight: 800; overflow-wrap: anywhere; }
   background: #fff;
   border: 1px solid var(--sl-color-gray-5);
 }
+/* Logo na altura do nome do site */
+.site-title img { height: 1.5em; width: auto; }
