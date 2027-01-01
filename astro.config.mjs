@@ -8,7 +8,8 @@ const REPO = 'https://github.com/kebs19/dcal';
 export default defineConfig({
   integrations: [
     starlight({
-      title: 'Minha Wiki',
+      title: 'DisplayCAL',
+      customCss: ['./src/styles/custom.css'],
       locales: { root: { label: 'Português (Brasil)', lang: 'pt-BR' } },
       social: [{ icon: 'github', label: 'GitHub', href: REPO }],
       // Mostra o link "Editar página", que abre o arquivo no GitHub
