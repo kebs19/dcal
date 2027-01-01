@@ -1,0 +1,9 @@
+{
+  // O nome precisa ser igual ao nome do Worker no painel do Cloudflare
+  "name": "minha-wiki",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

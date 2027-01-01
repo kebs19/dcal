@@ -1,0 +1,18 @@
+{
+  "name": "minha-wiki",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "0.43.3",
+    "astro": "7.5.2"
+  },
+  "devDependencies": {
+    "wrangler": "4.176.0"
+  }
+}
