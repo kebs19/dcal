@@ -1,5 +1,5 @@
 ---
-title: Versão atual versus versão abandonada
+title: Versão atual (2027) versus versão abandonada (2019)
 description: DisplayCAL antigo (2019) vs. DisplayCAL-py3 (2027)
 ---
 ## DisplayCAL antigo (2019) vs. DisplayCAL-py3 (2027)
